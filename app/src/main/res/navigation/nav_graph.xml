@@ -1,0 +1,52 @@
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/loginFragment"> <fragment
+    android:id="@+id/loginFragment"
+    android:name="com.example.novelku.Login"
+    android:label="Login"
+    tools:layout="@layout/fragment_login" >
+    <action
+        android:id="@+id/action_login_to_home"
+        app:destination="@id/beranda"
+        app:popUpTo="@id/loginFragment"
+        app:popUpToInclusive="true"/>
+    <action
+        android:id="@+id/action_login_to_register"
+        app:destination="@id/registerFragment" />
+
+</fragment>
+
+
+    <fragment
+        android:id="@+id/beranda"
+        android:name="com.example.novelku.Beranda"
+        android:label="Beranda" />
+
+
+    <fragment
+        android:id="@+id/rak_buku"
+        android:name="com.example.novelku.RakBuku"
+        android:label="Rak Buku" />
+
+    <fragment
+        android:id="@+id/registerFragment"
+        android:name="com.example.novelku.Register"
+        android:label="Register"
+        tools:layout="@layout/fragment_register">
+
+        <action
+            android:id="@+id/action_register_to_login"
+            app:destination="@id/loginFragment"
+            app:popUpTo="@id/loginFragment"
+            app:popUpToInclusive="true" />
+
+    </fragment>
+
+    <fragment
+        android:id="@+id/profile"
+        android:name="com.example.novelku.Profile"
+        android:label="Profile" />
+
+</navigation>

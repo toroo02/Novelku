@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:title="Beranda"
+        android:id="@+id/beranda"
+        android:icon="@drawable/beranda"/>
+    <item android:title="Rak Buku"
+        android:id="@+id/rak_buku"
+        android:icon="@drawable/rak_buku"/>
+    <item android:title="Profil"
+        android:id="@+id/profile"
+        android:icon="@drawable/profile"/>
+</menu>
